@@ -12,8 +12,8 @@
 **<freedom-323@mail.freedom323.dpdns.org>**
 
 [![BuyMeACoffee](https://raw.githubusercontent.com/pachadotdev/buymeacoffee-badges/main/bmc-yellow.svg)](https://buymeacoffee.com/fr323)
-
 [![HuggingFace](https://img.shields.io/badge/huggingface-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=white)](https://huggingface.co/freedom-323)
+[![Codeberg](https://raw.githubusercontent.com/freedom-323/freedom-323/refs/heads/main/assets/codeberg-badge.svg)](https://codeberg.org/freedom-323)
 
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=freedom-323&hide_title=true&show_icons=true&include_all_commits=true&theme=light_github)](https://github-stats-extended.vercel.app/api?username=freedom-323&hide_title=true&show_icons=true&include_all_commits=true&theme=light_github)
 
